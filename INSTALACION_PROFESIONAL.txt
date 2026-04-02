@@ -1,0 +1,73 @@
+======================================
+EXTRACTOR DE AUDIO - INSTALACION PROFESIONAL
+======================================
+
+Este instalador registra el programa en Windows como una aplicacion normal,
+permitiendo desinstalarlo desde "Configuracion > Aplicaciones".
+
+REQUISITOS:
+===========
+- Windows 10 o posterior
+- Python 3.8+ instalado
+  Descarga desde: https://www.python.org/downloads/
+  IMPORTANTE: Marca "Add Python to PATH" durante la instalacion
+
+INSTALACION:
+============
+1. Haz clic DERECHO en "INSTALAR_PROFESIONAL.bat"
+2. Selecciona "Ejecutar como administrador"
+3. Presiona YES si aparece un dialogo de Windows
+4. Espera a que termine (toma 2-5 minutos la primera vez)
+
+El instalador:
+- Descargara e instalara FFmpeg automaticamente
+- Instalara las dependencias de Python
+- Registrara el programa en Windows
+- Creara un acceso directo en el menu Inicio
+- Abrira el programa automaticamente
+
+USAR EL PROGRAMA:
+=================
+Despues de instalar, tienes 2 opciones:
+
+OPCION 1 (Recomendada):
+- Presiona la tecla Windows
+- Escribe "Extractor"
+- Haz clic en "Extractor de Audio"
+
+OPCION 2:
+- Abre "Configuracion > Aplicaciones > Aplicaciones instaladas"
+- Busca "Extractor de Audio"
+- Haz clic en "Iniciar"
+
+DESINSTALAR:
+=============
+OPCION 1 (Recomendada):
+- Ve a "Configuracion > Aplicaciones > Aplicaciones instaladas"
+- Busca "Extractor de Audio"
+- Haz clic en los 3 puntos (...) > Desinstalar
+- Confirma
+
+OPCION 2:
+- Panel de Control > Programas > Programas y caracteristicas
+- Busca "Extractor de Audio"
+- Haz clic derecho > Desinstalar
+- Confirma
+
+PROBLEMAS:
+==========
+P: "Python no está instalado"
+R: Descárgalo desde https://www.python.org/downloads/
+   IMPORTANTE: Marca "Add Python to PATH"
+
+P: "Necesito ejecutar como administrador"
+R: Haz clic DERECHO en INSTALAR_PROFESIONAL.bat
+   Selecciona "Ejecutar como administrador"
+
+P: El instalador no funciona
+R: Prueba abriendo PowerShell como administrador y ejecutando:
+   powershell -ExecutionPolicy Bypass -File Installer.ps1
+
+======================================
+¡Listo para instalar!
+======================================

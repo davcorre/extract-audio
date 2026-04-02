@@ -1,0 +1,74 @@
+======================================
+EXTRACTOR DE AUDIO DE VIDEOS
+======================================
+
+INSTALACION Y USO (MUY FACIL)
+======================================
+
+REQUISITO PREVIO:
+- Tener Python instalado
+  Si no lo tienes: https://www.python.org/downloads/
+
+PASO 1 - INSTALACION:
+1. Abre la carpeta extract-audio
+2. Haz CLIC DERECHO en "INSTALAR_Y_EJECUTAR.ps1"
+3. Selecciona "Ejecutar con PowerShell"
+4. Presiona YES si aparece un dialogo
+5. Espera a que termine la instalacion (toma 1-2 minutos)
+
+Despues de esto:
+- Se creara un acceso directo en tu escritorio
+- FFmpeg se instalara automaticamente
+- Las dependencias se instalaran automaticamente
+- El programa se ejecutara automaticamente
+
+PASO 2 - USAR EL PROGRAMA:
+Despues de la instalacion, tienes 2 opciones:
+
+OPCION A (MAS FACIL):
+- Haz DOBLE CLIC en "Extractor de Audio" en tu escritorio
+
+OPCION B:
+- Haz DOBLE CLIC en "ejecutar.bat" en la carpeta extract-audio
+
+COMO USAR:
+1. Haz clic en "Agregar Videos" y selecciona los videos
+2. Haz clic en "Examinar" y elige dónde guardar los audios
+3. Selecciona el formato (MP3 es recomendado)
+4. Haz clic en "Extraer Audio"
+5. ¡Listo! Los audios se guardaran en la carpeta que elegiste
+
+======================================
+PREGUNTAS FRECUENTES
+======================================
+
+P: Me dice que Python no esta instalado
+R: Descargalo desde https://www.python.org/downloads/
+   IMPORTANTE: Marca la opcion "Add Python to PATH" durante la instalacion
+
+P: Dice "Ejecutar con PowerShell" pero no me aparece esa opcion
+R: 1. Haz clic derecho en el archivo
+   2. Selecciona "Abrir con..."
+   3. Busca "Windows PowerShell"
+   4. Marca "Usar esta aplicacion siempre"
+
+P: Se cierran las ventanas muy rapido
+R: Es normal si hay un error. Intenta ejecutar directamente desde PowerShell:
+   1. Abre PowerShell
+   2. Ve a la carpeta del programa
+   3. Escribe: powershell -ExecutionPolicy Bypass -File INSTALAR_Y_EJECUTAR.ps1
+
+P: Tarda mucho en instalar
+R: Es normal la primera vez (especialmente al descargar FFmpeg)
+   Puede tomar 2-5 minutos dependiendo de tu internet
+
+======================================
+SOPORTE
+======================================
+
+Si tienes problemas:
+1. Asegúrate de tener Python instalado
+2. Reinicia tu PC
+3. Intenta de nuevo
+
+¡Listo para usar!

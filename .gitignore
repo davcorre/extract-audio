@@ -1,0 +1,40 @@
+# Carpetas de compilación
+build/
+dist/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Archivos de PyInstaller
+*.spec
+
+# Archivos temporales
+*.tmp
+*.log
+*.vbs
+_temp_shortcut.vbs
+_create_shortcut.vbs
+_shortcut.vbs
+
+# Ambiente virtual
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de Windows
+*.lnk
+*.bat
+
+# Node (si lo uses)
+node_modules/
+package-lock.json
